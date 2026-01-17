@@ -1,0 +1,18 @@
+[
+  {
+    "name": "HP 14s Laptop",
+    "price": 480,
+    "description": "14 inch HP laptop Intel i5 8GB RAM 512GB SSD silver"
+  },
+  {
+    "name": "Lenovo IdeaPad 3",
+    "price": 450,
+    "description": "Lenovo laptop 15 inch Ryzen 5 16GB RAM 512GB SSD"
+  },
+  {
+    "name": "Dell Inspiron 15",
+    "price": 520,
+    "description": "Dell Inspiron 15 inch 8GB RAM 1TB SSD backlit keyboard"
+  }
+]
+
